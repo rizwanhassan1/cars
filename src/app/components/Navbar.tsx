@@ -6,7 +6,7 @@ const Navbar = () => {
       <Link href="/">Home Page</Link>
       <Link href="stock/">Our Stock</Link>
       <Link href="about-us/">About US</Link>
-      <Link href="Contact-us/">Contact US</Link>  
+      <Link href="contact/">Contact US</Link>  
     </div>
   )
 }

@@ -2,7 +2,8 @@ import React from 'react'
 
 const page = () => {
   return (
-    <div><figure className="md:flex bg-slate-100 rounded-xl p-8 md:p-0 dark:bg-slate-800">
+    <div>
+        <figure className="md:flex bg-slate-100 rounded-xl p-8 md:p-0 dark:bg-slate-800">
   <div className="pt-6 md:p-8 text-center md:text-left space-y-4">
     <blockquote>
         <p className="text-lg text-bd text-center text-black-800">
@@ -37,7 +38,8 @@ const page = () => {
       </div>
     </figcaption>
   </div>
-</figure></div>
+</figure>
+    </div>
   )
 }
 
